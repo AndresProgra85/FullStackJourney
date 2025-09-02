@@ -1,2 +1,2 @@
 # FullStackJourney
-Área de aprendizaje 
+Área de aprendizaje. 
